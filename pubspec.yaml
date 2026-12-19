@@ -1,0 +1,30 @@
+name: habit_tracker
+description: Arabic daily habit tracker
+publish_to: "none"
+version: 2.4.1+12
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  web_socket_channel: ^2.4.0
+  shared_preferences: ^2.2.2
+  provider: ^6.1.1
+  convert: ^3.1.1          # for base64 encoding the app name
+  flutter_local_notifications: ^21.0.0
+  home_widget: ^0.11.0
+  timezone: ^0.11.2
+  share_plus: ^10.0.0
+  image_picker: ^1.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
